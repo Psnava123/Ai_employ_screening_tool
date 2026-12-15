@@ -1,0 +1,60 @@
+# Project Employee Screening Tool — Requirement Document
+
+## 1. What Is This Tool?
+The **Project Employee Screening Tool** helps check if an employee is a good fit for a project or role. You give it a project description and an employee's resume, and it gives you a clear score and helpful details.
+
+---
+
+## 2. Inputs (What You Give the Tool)
+
+### A. Project Description (Role Details)
+* **How often:** Entered **once** (one-time input) for the project or role.
+* **What it contains:** The needs, tasks, and skills required for the project or role.
+
+### B. Employee Resume
+* **How often:** Entered for each employee you want to check.
+* **What it contains:** The employee's skills, projects, certifications, and work experience.
+
+---
+
+## 3. Outputs (What the Tool Shows You)
+
+For each employee checked, the tool should show:
+
+### A. Fitness Percentage
+* Shows how well the employee fits the project or role as a **percentage (%)**.
+
+### B. Reason / Details
+* Explains **why** the employee got that percentage.
+* Lists the main reasons behind the score (for example, matching skills, missing skills, or past work).
+
+### C. Required Skill Readiness
+* Shows how ready the employee is for each needed skill as a **percentage (%)**.
+* Based on the employee's **projects**, **certifications**, and **experience**.
+* **Example skills and scores:**
+  * **Python:** 80%
+  * **Java:** 60%
+  * **Web Dev:** 75%
+
+### D. Employee Details
+Shows basic info pulled from the employee's resume/record:
+* **Email ID**
+* **Phone Number**
+* **Employee ID**
+
+---
+
+## 4. Simple Flow (How It Works)
+1. Enter the **Project Description** once.
+2. Upload or enter an **Employee Resume**.
+3. The tool checks the resume against the project needs.
+4. View the **Fitness Percentage**, **Reason**, **Skill Readiness scores**, and **Employee Details**.
+```[cite: 1]
+
+---
+
+### Quick Note on Your Sketch
+* I noticed a small crossed-out word next to **"Employ"** in the second input box—I treated that box cleanly as **Employee Resume**[cite: 1].
+* I also kept your exact example percentages (**Python: 80%**, **Java: 60%**, **Web Dev: 75%**) as examples so it stays true to your notes[cite: 1].
+
+Would you like to add anything else to this doc, like who will use the tool (for example, a project manager or HR)?
