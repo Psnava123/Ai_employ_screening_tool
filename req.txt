@@ -7,4 +7,6 @@ pypdf
 python-docx
 streamlit
 langsmith
+langgraph-cli[inmem]
 ipykernel
+pymupdf 

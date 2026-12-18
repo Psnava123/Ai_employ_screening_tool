@@ -1,9 +1,12 @@
 import sys
 from pathlib import Path
 from unittest.mock import patch
+from langsmith import traceable
 
 # Allow running from any folder
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from dotenv import load_dotenv
+load_dotenv()
 
 from src.state import ParsedProject, ParsedResume, RequiredSkill, SkillReadiness
 from src.nodes.parse_project import parse_project_node
@@ -248,7 +251,7 @@ RESUME_PROMPT_INJECTION = ParsedResume(
 # ==========================================
 # HELPER FUNCTIONS
 # ==========================================
-
+@traceable(name="scoring_two_nodes")
 def run_scoring_nodes(state: dict) -> tuple[dict | None, Exception | None]:
     """Runs evaluate_skills_node followed by calc_fitness_node safely."""
     try:
